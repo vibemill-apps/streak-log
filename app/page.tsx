@@ -10,7 +10,7 @@ export default function Home() {
   const [showMethodology, setShowMethodology] = useState(false);
 
   return (
-    <main className="max-w-[640px] mx-auto px-6 py-16 md:py-24">
+    <main className="max-w-[640px] mx-auto px-7 py-16 md:py-24">
       {/* Hero */}
       <header className="mb-16">
         <p className="text-sm font-mono uppercase tracking-[0.2em] text-emerald-600 dark:text-emerald-400 mb-4">
